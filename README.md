@@ -57,11 +57,15 @@ longitudinal dataset.
 
 ### National annual trends
 
-![National annual trends](figures/national_annual_trends.png)
+![National annual trends](figures/annual_us_cases.png)
+
+### Annual Cases (Rolling Average)
+
+![Annual rolling average](figures/annual_cases_rolling_average.png)
 
 ### Top states by cumulative reported cases
 
-![Top states](figures/top_10_states.png)
+![Top states by cumulative reported cases](figures/top_10_states_total_cases.png)
 
 ### Regional trends
 
